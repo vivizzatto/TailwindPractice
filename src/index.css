@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme{
+  --color-rosinha-500: #ffa3a3;
+  --color-rosinha-400: #ffc4c4;
+  --color-rosinha-300: #ffd6d6;
+  --color-rosinha-600: #ff8686;
+}
